@@ -1,0 +1,24 @@
+{
+    "name": "frost-assetman-apt",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "@noble/hashes": "^1.8.0",
+        "@solana/web3.js": "^1.98.4",
+        "dotenv": "^17.2.1",
+        "frost-lib": "file:/home/sadegh/Projects/zellular/frost-lib"
+    },
+    "devDependencies": {
+        "@types/node": "^20.19.9",
+        "ts-node": "^10.9.2",
+        "tsx": "^4.20.3",
+        "typescript": "^5.9.2"
+    }
+}
