@@ -13,7 +13,7 @@
         "@noble/hashes": "^1.8.0",
         "@solana/web3.js": "^1.98.4",
         "dotenv": "^17.2.1",
-        "frost-lib": "file:/home/sadegh/Projects/zellular/frost-lib"
+        "frost-lib": "git://github.com/sadeghte/frost-lib.git"
     },
     "devDependencies": {
         "@types/node": "^20.19.9",
